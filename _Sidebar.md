@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Why Proxy](Proxyfile)
-- [What's new]()
+- [What's new](WhatsNew)
 - [Dev Docs](https://auroraframework.github.io/Aurora.swift/)
